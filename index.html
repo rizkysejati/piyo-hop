@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#bfe6ff">
+<title>Piyo Hop 🐥</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wrap">
+  <canvas id="game" aria-label="Area permainan Piyo Hop"></canvas>
+
+  <div id="hud" class="hidden"><div id="score">0</div></div>
+  <button id="muteBtn" class="icon-btn" aria-label="Nyalakan atau matikan musik">🎵</button>
+
+  <section id="start" class="screen">
+    <div class="title-block">
+      <h1>Piyo <span>Hop</span></h1>
+      <p class="sub">Si anak ayam mau terbang!</p>
+    </div>
+    <div class="start-bottom">
+      <ul class="how">
+        <li>✨ Tekan <b>Space</b> / <b>↑</b> / klik / tap untuk melompat</li>
+        <li>🍬 Lewati permen +1 &nbsp; ⭐ Bintang +5 &nbsp; 🫧 Gelembung = perisai</li>
+      </ul>
+      <p class="best">Rekor terbaik: <b id="startBest">0</b></p>
+      <button id="startBtn" class="btn">▶ Start Game</button>
+      <button id="musicBtn" class="btn btn-alt">🎵 Toggle Music</button>
+    </div>
+  </section>
+
+  <section id="gameover" class="screen modal-bg hidden">
+    <div class="modal" role="dialog" aria-labelledby="goTitle">
+      <h2 id="goTitle">Oopsie! 🥺</h2>
+      <div id="newRecord" class="badge hidden">🎉 Rekor Baru! 🎉</div>
+      <div class="stats">
+        <div><span>Skor</span><b id="finalScore">0</b></div>
+        <div><span>Rekor</span><b id="finalBest">0</b></div>
+      </div>
+      <button id="againBtn" class="btn">↻ Play Again</button>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
